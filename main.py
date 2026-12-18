@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Revision: line sharpened and gate limit re-checked before submission.
+# Revision: line sharpened, gate limit re-checked, and the nickname kept.
 """One line: the worst advice ever actually followed, and what it cost."""
 import os
 
