@@ -1,0 +1,18 @@
+#!/usr/bin/env python3
+"""One line: the worst advice ever actually followed, and what it cost."""
+import os
+
+TEXT = "'Just wing the presentation' - I did, and now my slides have a fan club, my boss has questions, and I have a nickname."
+
+assert len(TEXT) + 1 <= 140
+assert "\n" not in TEXT
+
+
+def main():
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(TEXT + "\n")
+
+
+if __name__ == "__main__":
+    main()
