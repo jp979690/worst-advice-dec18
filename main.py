@@ -5,6 +5,7 @@ import os
 
 TEXT = "'Just wing the presentation' - I did, and now my slides have a fan club, my boss has questions, and I have a nickname I cannot return."
 
+# The gate counts the trailing newline, so keep one character spare.
 assert len(TEXT) + 1 <= 140
 assert "\n" not in TEXT
 
