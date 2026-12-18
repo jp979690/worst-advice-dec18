@@ -2,7 +2,7 @@
 """One line: the worst advice ever actually followed, and what it cost.
 
 Three beats in one breath: the advice, the fan club it earned the
-slides, and the nickname that cannot be returned.
+slides, the boss's questions, and the nickname that cannot be returned.
 """
 import os
 
