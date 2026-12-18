@@ -1,9 +1,15 @@
 #!/usr/bin/env python3
-# Revision: line sharpened, gate limit re-checked, and the nickname kept.
-"""One line: the worst advice ever actually followed, and what it cost."""
+"""One line: the worst advice ever actually followed, and what it cost.
+
+Three beats in one breath: the advice, the fan club it earned the
+slides, and the nickname that cannot be returned.
+"""
 import os
 
-TEXT = "'Just wing the presentation' - I did, and now my slides have a fan club, my boss has questions, and I have a nickname I cannot return."
+TEXT = (
+    "'Just wing the presentation' - I did, and now my slides have a fan club, "
+    "my boss has questions, and I have a nickname I cannot return."
+)
 
 # The gate counts the trailing newline, so keep one character spare.
 assert len(TEXT) + 1 <= 140
