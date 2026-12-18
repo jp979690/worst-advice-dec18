@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
+# Revision: line sharpened and gate limit re-checked before submission.
 """One line: the worst advice ever actually followed, and what it cost."""
 import os
 
-TEXT = "'Just wing the presentation' - I did, and now my slides have a fan club, my boss has questions, and I have a nickname."
+TEXT = "'Just wing the presentation' - I did, and now my slides have a fan club, my boss has questions, and I have a nickname I cannot return."
 
 assert len(TEXT) + 1 <= 140
 assert "\n" not in TEXT
